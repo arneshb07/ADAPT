@@ -2,7 +2,7 @@
 
 **Vishwakarma Awards 2026–27 | Stage 3 software prototype**
 
-ADAPT combines CPU-based computer vision and anomaly screening with a Streamlit inspection dashboard, a virtual conveyor and traceable quality records. This repository reconstructs the shared project source and preserves the development evidence. It does not claim a deployed or physically assembled inspection cell.
+ADAPT combines CPU-based computer vision and anomaly screening with a Streamlit inspection dashboard, a virtual conveyor and traceable quality records. This repository assembles the team-shared source exports, Stage 3 phase upgrades and recorded development evidence into a reproducible submission package. Packaging and documentation are distinct from the original development and measured laptop runs. It does not claim a deployed or physically assembled inspection cell.
 
 ![Proposed Raspberry Pi 5 hardware architecture](assets/adapt_hardware_architecture.png)
 
@@ -73,4 +73,4 @@ Run the accuracy experiments in order, since some reuse earlier reports stored i
 
 ## Scope and publication
 
-This is an engineering development prototype, not a certified inspection or safety system. Raspberry Pi deployment, actual camera capture, physical fabrication and lab/field validation remain unverified. The Stage 3 template requires physical evidence; software replay cannot substitute for that requirement without organizer approval. The final video/PPT are not included because their final files were not supplied. Review evidence and third-party image rights before public release. No open-source licence is asserted without team approval.
+This is an engineering development prototype, not a certified inspection or safety system. Raspberry Pi deployment, actual camera capture, physical fabrication and lab/field validation remain unverified. The Stage 3 template requires physical evidence; software replay cannot substitute for that requirement without organizer approval. The Stage 3 presentation and demonstration video are submitted separately through the competition submission materials; they are not hosted in this repository. The evidence folder records both the 31-test team-laptop run and the 43-test packaging check, which are separate environments. Review third-party image rights, privacy and any IP implications before further public distribution. No open-source licence is asserted without team approval.
