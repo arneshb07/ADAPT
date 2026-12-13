@@ -13,4 +13,4 @@ Record the actual dashboard, not a mockup. Fit/calibrate before recording, selec
 | 01:40–01:49 | Show completed external example. External images are supported, but remain under manual review because their acquisition conditions are not validated. |
 | 01:49–01:58 | Return to dashboard. This demonstrates real software inspection with simulated industrial automation, forming a foundation for future physical integration. Thank you. |
 
-Use separate clips if required; preserve genuine results. Do not imply physical hardware has been assembled or tested. Final recorded video and submission PPT are not supplied in this snapshot.
+Use separate clips if required; preserve genuine results. Do not imply physical hardware has been assembled or tested. This document is the recording guide, not a verified transcript of the final video. The recorded demonstration and submission PPT are supplied separately through the competition submission materials.
