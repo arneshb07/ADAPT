@@ -1,0 +1,40 @@
+{
+  "fit_count": 176,
+  "calibration_count": 44,
+  "thresholds": {
+    "ai_score": 0.6247701644897461,
+    "shape_score": 0.25789782208502343,
+    "color_score": 0.43723630890997917,
+    "joint": 1.0326607668759828,
+    "pixel": 0.6407444477081299
+  },
+  "good_total": 22,
+  "good_flagged": 7,
+  "defect_total": 93,
+  "defect_missed": 12,
+  "median_inspection_ms": 38.30050000397023,
+  "p95_inspection_ms": 42.275129999325145,
+  "per_category": {
+    "bent": {
+      "total": 25,
+      "review": 24
+    },
+    "color": {
+      "total": 22,
+      "review": 17
+    },
+    "flip": {
+      "total": 23,
+      "review": 23
+    },
+    "good": {
+      "total": 22,
+      "review": 7
+    },
+    "scratch": {
+      "total": 23,
+      "review": 17
+    }
+  },
+  "note": "Recomputed development screening, not independent validation. Timing includes core measurement and overlay; optional alignment, fit and file loading excluded. PASS is a development screening outcome only."
+}

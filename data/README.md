@@ -1,0 +1,3 @@
+# Dataset setup
+
+Download the metal_nut category from the [official MVTec AD dataset page](https://www.mvtec.com/company/research/datasets/mvtec-ad). Follow its dataset terms; the images and pretrained weights are not redistributed in this repository. Extract to `data/raw/mvtec-ad-metal-nut/metal_nut/` with `train/good`, `test/{good,bent,color,flip,scratch}` and `ground_truth/{bent,color,flip,scratch}`. The recorded split uses 176 normal fitting and 44 held-out normal calibration images, with 115 repeatedly examined development images. The latter are not an untouched final test set. Do not mix independent external images into the training set without defining a new calibration and test protocol.

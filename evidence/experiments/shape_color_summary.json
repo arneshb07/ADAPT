@@ -1,0 +1,246 @@
+{
+  "fit_count": 176,
+  "valid_fit_count": 176,
+  "fitting_errors": [],
+  "calibration_count": 44,
+  "development_count": 115,
+  "memory_report_folder": "%TEMP%\\ADAPT_memory_experiment\\20261209_183743_802913",
+  "memory_results_sha256": "72c5a57e2cbc17966cf3a38db97628aa6aa157b3341a337cdf5d0a810d8b8712",
+  "metrics": {
+    "ai_score": {
+      "threshold": 0.6250171065330505,
+      "calibration_total": 44,
+      "calibration_flagged": 3,
+      "development_valid": 115,
+      "development_unavailable": 0,
+      "roc_auc_valid_only": 0.886119257086999,
+      "average_precision_valid_only": 0.9732213559403301,
+      "good_total": 22,
+      "good_flagged": 6,
+      "defect_total": 93,
+      "defect_missed": 19,
+      "per_defect_class": {
+        "bent": {
+          "count": 25,
+          "missed": 9,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.8
+        },
+        "color": {
+          "count": 22,
+          "missed": 7,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.8347107438016529
+        },
+        "flip": {
+          "count": 23,
+          "missed": 0,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 1.0
+        },
+        "scratch": {
+          "count": 23,
+          "missed": 3,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.9150197628458497
+        }
+      }
+    },
+    "shape_score": {
+      "threshold": 0.25789782208502343,
+      "calibration_total": 44,
+      "calibration_flagged": 3,
+      "development_valid": 114,
+      "development_unavailable": 1,
+      "roc_auc_valid_only": 0.717885375494071,
+      "average_precision_valid_only": 0.9188148865508248,
+      "good_total": 22,
+      "good_flagged": 7,
+      "defect_total": 93,
+      "defect_missed": 34,
+      "per_defect_class": {
+        "bent": {
+          "count": 25,
+          "missed": 3,
+          "unavailable": 1,
+          "roc_auc_vs_good_valid_only": 0.875
+        },
+        "color": {
+          "count": 22,
+          "missed": 16,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.4772727272727273
+        },
+        "flip": {
+          "count": 23,
+          "missed": 0,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.9486166007905138
+        },
+        "scratch": {
+          "count": 23,
+          "missed": 15,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.5533596837944664
+        }
+      }
+    },
+    "color_score": {
+      "threshold": 0.43723630890997917,
+      "calibration_total": 44,
+      "calibration_flagged": 3,
+      "development_valid": 114,
+      "development_unavailable": 1,
+      "roc_auc_valid_only": 0.6274703557312252,
+      "average_precision_valid_only": 0.8984456129708915,
+      "good_total": 22,
+      "good_flagged": 2,
+      "defect_total": 93,
+      "defect_missed": 54,
+      "per_defect_class": {
+        "bent": {
+          "count": 25,
+          "missed": 24,
+          "unavailable": 1,
+          "roc_auc_vs_good_valid_only": 0.2840909090909091
+        },
+        "color": {
+          "count": 22,
+          "missed": 8,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.75
+        },
+        "flip": {
+          "count": 23,
+          "missed": 10,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.8320158102766798
+        },
+        "scratch": {
+          "count": 23,
+          "missed": 12,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.6640316205533597
+        }
+      }
+    },
+    "ai_shape_score": {
+      "threshold": 1.0085396336674821,
+      "calibration_total": 44,
+      "calibration_flagged": 3,
+      "development_valid": 114,
+      "development_unavailable": 1,
+      "roc_auc_valid_only": 0.8196640316205533,
+      "average_precision_valid_only": 0.941589217948373,
+      "good_total": 22,
+      "good_flagged": 9,
+      "defect_total": 93,
+      "defect_missed": 11,
+      "per_defect_class": {
+        "bent": {
+          "count": 25,
+          "missed": 1,
+          "unavailable": 1,
+          "roc_auc_vs_good_valid_only": 0.9128787878787878
+        },
+        "color": {
+          "count": 22,
+          "missed": 7,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.6776859504132232
+        },
+        "flip": {
+          "count": 23,
+          "missed": 0,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.9486166007905138
+        },
+        "scratch": {
+          "count": 23,
+          "missed": 3,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.7292490118577075
+        }
+      }
+    },
+    "ai_color_score": {
+      "threshold": 1.0085396336674821,
+      "calibration_total": 44,
+      "calibration_flagged": 3,
+      "development_valid": 114,
+      "development_unavailable": 1,
+      "roc_auc_valid_only": 0.8759881422924901,
+      "average_precision_valid_only": 0.9673097602419103,
+      "good_total": 22,
+      "good_flagged": 4,
+      "defect_total": 93,
+      "defect_missed": 17,
+      "per_defect_class": {
+        "bent": {
+          "count": 25,
+          "missed": 8,
+          "unavailable": 1,
+          "roc_auc_vs_good_valid_only": 0.7670454545454546
+        },
+        "color": {
+          "count": 22,
+          "missed": 6,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.8533057851239669
+        },
+        "flip": {
+          "count": 23,
+          "missed": 0,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.9802371541501976
+        },
+        "scratch": {
+          "count": 23,
+          "missed": 3,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.9071146245059288
+        }
+      }
+    },
+    "combined_score": {
+      "threshold": 1.0326607668759828,
+      "calibration_total": 44,
+      "calibration_flagged": 3,
+      "development_valid": 114,
+      "development_unavailable": 1,
+      "roc_auc_valid_only": 0.8443675889328063,
+      "average_precision_valid_only": 0.9497062954577922,
+      "good_total": 22,
+      "good_flagged": 7,
+      "defect_total": 93,
+      "defect_missed": 13,
+      "per_defect_class": {
+        "bent": {
+          "count": 25,
+          "missed": 1,
+          "unavailable": 1,
+          "roc_auc_vs_good_valid_only": 0.9071969696969697
+        },
+        "color": {
+          "count": 22,
+          "missed": 6,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.7727272727272727
+        },
+        "flip": {
+          "count": 23,
+          "missed": 0,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.9486166007905138
+        },
+        "scratch": {
+          "count": 23,
+          "missed": 6,
+          "unavailable": 0,
+          "roc_auc_vs_good_valid_only": 0.7430830039525692
+        }
+      }
+    }
+  },
+  "note": "Exploratory screening only. Shape/color use dark-background silhouette and approximate bore exclusion. Cached AI scores assume unchanged dataset contents; paths/splits checked, original image bytes not independently verified. Unavailable measurements flag review; AUC is valid-score subset only. Joint thresholds calibrated on same normal holdout, no defect labels used for fitting or thresholds. Not a full inspection pipeline or independent validation."
+}

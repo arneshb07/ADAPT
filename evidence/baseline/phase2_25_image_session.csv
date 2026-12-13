@@ -1,0 +1,26 @@
+part,image,decision,virtual_route,anomaly_score,inspection_ms,reason
+1,bent/000.png,REVIEW,Manual review hold,0.8143497705459595,457.2403000056511,OpenCV detected candidate image differences; operator review required
+2,color/000.png,REVIEW,Manual review hold,0.7778299450874329,654.4877999986056,OpenCV detected candidate image differences; operator review required
+3,flip/000.png,REVIEW,Manual review hold,0.8585575819015503,381.42079999670386,Alignment not confirmed; operator review required.
+4,good/001.png,REVIEW,Manual review hold,0.7654418349266052,396.939400001429,OpenCV detected candidate image differences; operator review required
+5,scratch/000.png,REVIEW,Manual review hold,0.7519761919975281,264.35070000297856,OpenCV detected candidate image differences; operator review required
+6,bent/001.png,REVIEW,Manual review hold,0.7722780704498291,354.62539999571163,Alignment not confirmed; operator review required.
+7,color/001.png,REVIEW,Manual review hold,0.7656477689743042,337.767699995311,OpenCV detected candidate image differences; operator review required
+8,flip/001.png,REVIEW,Manual review hold,0.8829264640808105,1069.2986000067322,OpenCV detected candidate image differences; operator review required
+9,good/002.png,REVIEW,Manual review hold,0.7562835216522217,529.5187000010628,OpenCV detected candidate image differences; operator review required
+10,scratch/001.png,REVIEW,Manual review hold,0.8183713555335999,346.4250999968499,OpenCV detected candidate image differences; operator review required
+11,bent/002.png,REVIEW,Manual review hold,0.7594652771949768,513.1471000058809,OpenCV detected candidate image differences; operator review required
+12,color/002.png,REVIEW,Manual review hold,0.7615415453910828,996.910999994725,OpenCV detected candidate image differences; operator review required
+13,flip/002.png,REVIEW,Manual review hold,0.8475372195243835,436.43090000841767,Alignment not confirmed; operator review required.
+14,good/003.png,REVIEW,Manual review hold,0.7593007683753967,1698.2627999968827,Alignment not confirmed; operator review required.
+15,scratch/002.png,REVIEW,Manual review hold,0.7932415008544922,530.145700002322,OpenCV detected candidate image differences; operator review required
+16,bent/003.png,REVIEW,Manual review hold,0.7706128358840942,509.68339999963064,OpenCV detected candidate image differences; operator review required
+17,color/003.png,REVIEW,Manual review hold,0.807461678981781,412.78959999908693,OpenCV detected candidate image differences; operator review required
+18,flip/003.png,REVIEW,Manual review hold,0.8789135217666626,899.192500000936,OpenCV detected candidate image differences; operator review required
+19,good/004.png,REVIEW,Manual review hold,0.7329807877540588,1077.8866000036942,OpenCV detected candidate image differences; operator review required
+20,scratch/003.png,REVIEW,Manual review hold,0.7899327278137207,400.52700000524055,OpenCV detected candidate image differences; operator review required
+21,bent/004.png,REVIEW,Manual review hold,0.7339487075805664,445.39210000948515,OpenCV detected candidate image differences; operator review required
+22,color/004.png,REVIEW,Manual review hold,0.7651593089103699,673.2302000018535,OpenCV detected candidate image differences; operator review required
+23,flip/004.png,REVIEW,Manual review hold,0.8568320870399475,819.1453000035835,OpenCV detected candidate image differences; operator review required
+24,good/005.png,REVIEW,Manual review hold,0.7776818871498108,223.57519999786746,OpenCV detected candidate image differences; operator review required
+25,scratch/004.png,REVIEW,Manual review hold,0.8357846736907959,290.50430000643246,Alignment not confirmed; operator review required.

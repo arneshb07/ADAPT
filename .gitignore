@@ -1,0 +1,25 @@
+# Environments, secrets and machine-local files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Downloaded dataset, trained weights, generated outputs
+/data/raw/
+/data/processed/
+/data/test/
+/data/outputs/
+/models/*.pt
+/models/*.pth
+/outputs/
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

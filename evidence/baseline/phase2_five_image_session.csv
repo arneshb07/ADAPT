@@ -1,0 +1,6 @@
+﻿,part,image,decision,virtual_route,anomaly_score,inspection_ms,reason
+0,1,bent/000.png,REVIEW,Manual review hold,0.8143497705459595,492.08029999863356,OpenCV detected candidate image differences; operator review required
+1,2,color/000.png,REVIEW,Manual review hold,0.7778299450874329,692.439500009641,OpenCV detected candidate image differences; operator review required
+2,3,flip/000.png,REVIEW,Manual review hold,0.8585575819015503,387.46810000156984,Alignment not confirmed; operator review required.
+3,4,good/001.png,REVIEW,Manual review hold,0.7654418349266052,498.8125000090804,OpenCV detected candidate image differences; operator review required
+4,5,scratch/000.png,REVIEW,Manual review hold,0.7519761919975281,288.20270000142045,OpenCV detected candidate image differences; operator review required
